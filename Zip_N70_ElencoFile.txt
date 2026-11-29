@@ -17,7 +17,7 @@ MSYS_DF02_ANALISI_LINK.MD
 MSYS_N02________________________________________________________________MSYS.txt
 Project_MSYS_DF02.sublime-project
 Project_MSYS_DF02.sublime-workspace
-README_DF02.MD
+README_DF02_TIPO_DI_OGGETTO.MD
 ZIP_7ZIP_________________________________________________________________ZZ.txt
 ZIP_7ZIP_INCREMENTALE_{CRIPTA+DECODIFICA_INTERNO}.BAT
 ZIP_7ZIP_INCREMENTALE_FILE_LOG.TXT
